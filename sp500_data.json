@@ -9,7 +9,7 @@
         "pe": 14.91,
         "pb": 12.55,
         "ps": 9.26,
-        "evEbitda": 14.68,
+        "evEbitda": 13.51,
         "shortDesc": "Semiconductors",
         "story": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
         "estEps": 2.48,
@@ -91,7 +91,7 @@
         "marketIndex": "S&P 500",
         "price": 345.87,
         "profit": 27.6,
-        "pe": 38.52,
+        "pe": 38.64,
         "pb": 44.84,
         "ps": 10.5,
         "evEbitda": 29.53,
@@ -101,7 +101,7 @@
         "actEps": 2.1,
         "surprise": 5.8,
         "nextEarnings": "2027-01-28",
-        "fairPe": 38.52,
+        "fairPe": 38.64,
         "epsStd": 0.049,
         "history": [
             {
@@ -694,7 +694,7 @@
         "history": [
             {
                 "quarter": "2027 Q1",
-                "est": 5.86,
+                "est": 5.84,
                 "act": "-",
                 "surprise": "-",
                 "status": "等待公佈"
