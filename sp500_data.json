@@ -6,7 +6,7 @@
         "marketIndex": "S&P 500",
         "price": 123.28,
         "profit": 62.5,
-        "pe": 13.28,
+        "pe": 13.24,
         "pb": 11.12,
         "ps": 8.18,
         "evEbitda": 12.01,
@@ -16,7 +16,7 @@
         "actEps": 2.68,
         "surprise": 8.28,
         "nextEarnings": "2027-02-24",
-        "fairPe": 13.28,
+        "fairPe": 13.24,
         "epsStd": 0.056,
         "history": [
             {
@@ -91,7 +91,7 @@
         "marketIndex": "S&P 500",
         "price": 326.57,
         "profit": 27.6,
-        "pe": 36.9,
+        "pe": 36.37,
         "pb": 42.34,
         "ps": 9.91,
         "evEbitda": 27.89,
@@ -101,7 +101,7 @@
         "actEps": 2.1,
         "surprise": 5.8,
         "nextEarnings": "2027-01-28",
-        "fairPe": 36.9,
+        "fairPe": 36.37,
         "epsStd": 0.049,
         "history": [
             {
@@ -601,7 +601,7 @@
         "marketIndex": "S&P 500",
         "price": 558.17,
         "profit": 19.5,
-        "pe": 15.71,
+        "pe": 15.62,
         "pb": 0.0,
         "ps": 3.0,
         "evEbitda": -2.04,
@@ -611,7 +611,7 @@
         "actEps": 5.94,
         "surprise": -3.21,
         "nextEarnings": "2027-03-01",
-        "fairPe": 15.71,
+        "fairPe": 15.62,
         "epsStd": 0.471,
         "history": [
             {
@@ -679,7 +679,7 @@
         "marketIndex": "S&P 500",
         "price": 292.01,
         "profit": 34.6,
-        "pe": 12.34,
+        "pe": 12.25,
         "pb": 2.21,
         "ps": 4.07,
         "evEbitda": 0,
@@ -689,7 +689,7 @@
         "actEps": 5.75,
         "surprise": -3.24,
         "nextEarnings": "2027-01-14",
-        "fairPe": 12.34,
+        "fairPe": 12.25,
         "epsStd": 0.333,
         "history": [
             {
