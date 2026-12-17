@@ -6,17 +6,17 @@
         "marketIndex": "S&P 500",
         "price": 123.28,
         "profit": 62.5,
-        "pe": 13.73,
+        "pe": 13.28,
         "pb": 11.12,
         "ps": 8.18,
-        "evEbitda": 11.61,
+        "evEbitda": 12.01,
         "shortDesc": "Semiconductors",
         "story": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
         "estEps": 2.48,
         "actEps": 2.68,
         "surprise": 8.28,
         "nextEarnings": "2027-02-24",
-        "fairPe": 13.73,
+        "fairPe": 13.28,
         "epsStd": 0.056,
         "history": [
             {
@@ -601,7 +601,7 @@
         "marketIndex": "S&P 500",
         "price": 558.17,
         "profit": 19.5,
-        "pe": 15.82,
+        "pe": 15.71,
         "pb": 0.0,
         "ps": 3.0,
         "evEbitda": -2.04,
@@ -611,7 +611,7 @@
         "actEps": 5.94,
         "surprise": -3.21,
         "nextEarnings": "2027-03-01",
-        "fairPe": 15.82,
+        "fairPe": 15.71,
         "epsStd": 0.471,
         "history": [
             {
@@ -679,7 +679,7 @@
         "marketIndex": "S&P 500",
         "price": 292.01,
         "profit": 34.6,
-        "pe": 12.4,
+        "pe": 12.34,
         "pb": 2.21,
         "ps": 4.07,
         "evEbitda": 0,
@@ -689,7 +689,7 @@
         "actEps": 5.75,
         "surprise": -3.24,
         "nextEarnings": "2027-01-14",
-        "fairPe": 12.4,
+        "fairPe": 12.34,
         "epsStd": 0.333,
         "history": [
             {
