@@ -686,7 +686,7 @@
         "marketIndex": "S&P 500",
         "price": 308.22,
         "profit": 34.6,
-        "pe": 13.05,
+        "pe": 12.93,
         "pb": 2.33,
         "ps": 4.29,
         "evEbitda": 0,
@@ -696,7 +696,7 @@
         "actEps": 5.75,
         "surprise": -3.24,
         "nextEarnings": "2027-01-14",
-        "fairPe": 13.05,
+        "fairPe": 12.93,
         "epsStd": 0.333,
         "history": [
             {
